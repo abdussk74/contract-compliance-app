@@ -1,0 +1,27 @@
+{
+  "policyId": "POL-PRIVACY-001",
+  "title": "Data Privacy and Third-Party Data Sharing Policy",
+  "version": "2.0",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Chief Privacy Officer",
+  "category": "privacy",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Prohibition on Vendor Data Monetization",
+      "content": "Acme Corporation's data, including call records, network traffic data, usage patterns, employee personal data, customer data, and any derivative data, must never be sold, licensed, rented, transferred, or otherwise disclosed by any vendor to any third party for commercial purposes. Contracts that explicitly or implicitly permit vendors to monetize, aggregate, or transfer Acme's data to third parties including competitors, data brokers, or analytics companies are subject to automatic rejection. This is a non-negotiable control required by Acme's obligations under CCPA/CPRA and Acme's enterprise data governance framework."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Required Data Processing Agreement Terms",
+      "content": "All vendor contracts involving processing of personal data of Acme employees, customers, or end users must include a Data Processing Agreement (DPA) that addresses: (a) the categories of personal data being processed; (b) the specific purposes and legal basis for processing; (c) data retention and deletion obligations; (d) sub-processor management and approval rights; (e) security incident notification within 72 hours; (f) data subject rights assistance; (g) cross-border transfer mechanisms compliant with applicable law. Contracts without DPAs where personal data is processed are automatically escalated for Legal review."
+    },
+    {
+      "sectionId": "3",
+      "heading": "CCPA and CPRA Compliance Requirements",
+      "content": "Vendors serving as Service Providers under CCPA/CPRA must contractually commit not to sell or share personal information, not to retain, use, or disclose personal information outside the direct business relationship, and to comply with all applicable CPRA obligations. Vendors that the Privacy Officer determines may qualify as data brokers or that collect consumer personal information for cross-context behavioral advertising purposes must undergo enhanced privacy due diligence before contract execution. Any contract granting vendors rights to personal information beyond what is strictly necessary for service delivery is subject to Privacy Officer review."
+    }
+  ]
+}

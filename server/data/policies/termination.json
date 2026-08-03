@@ -1,0 +1,32 @@
+{
+  "policyId": "POL-TERMINATION-001",
+  "title": "Buyer Termination Rights Policy",
+  "version": "1.4",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Procurement",
+  "category": "termination",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Mandatory Buyer Termination for Convenience",
+      "content": "Acme Corporation must retain the right to terminate any vendor contract for convenience. The maximum acceptable notice period for termination for convenience is 90 days. Any contract that explicitly removes Acme's right to terminate during the initial term, or that imposes a notice period exceeding 180 days, is subject to automatic rejection. Contracts with non-cancellable or irrevocable initial terms where Acme has zero termination rights are categorically unacceptable. This is a mandatory control and cannot be waived without General Counsel approval."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Termination for Cause",
+      "content": "All vendor contracts must include Acme's right to terminate for cause including: (a) material breach by the supplier remaining uncured after 30 business days' written notice; (b) supplier insolvency or filing for bankruptcy protection; (c) supplier's failure to maintain required certifications or regulatory compliance. Cure periods exceeding 60 business days require VP Procurement approval. Contracts without a termination for cause right are automatically rejected."
+    },
+    {
+      "sectionId": "3",
+      "heading": "Unilateral Supplier Termination Rights",
+      "content": "Contracts that grant the supplier the right to terminate for any reason including business convenience, while denying the buyer equivalent rights, create an unacceptable power imbalance. If the supplier retains a unilateral termination right for convenience but Acme does not, the contract must be rejected or renegotiated to include equivalent buyer rights. Acceptable: both parties have termination for convenience. Unacceptable: supplier only has termination for convenience."
+    },
+    {
+      "sectionId": "4",
+      "heading": "Financial Consequences of Early Exit",
+      "content": "Early termination fees must be proportional to actual supplier losses. Termination fees exceeding 25% of remaining contract value require CFO sign-off. Termination fees exceeding 50% of remaining contract value are not permissible. Contracts requiring the buyer to pay all remaining fees through the end of the term upon early termination are equivalent to removing termination rights and will be treated as such."
+    }
+  ]
+}

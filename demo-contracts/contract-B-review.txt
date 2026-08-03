@@ -1,0 +1,130 @@
+MASTER SERVICES AGREEMENT
+Contract Reference: CTR-2026-047
+Date: March 10, 2026
+
+PARTIES
+Supplier: NationalNet Solutions Corp., an Illinois corporation,
+          233 South Wacker Drive, Suite 4500, Chicago, IL 60606
+Buyer:    Acme Corporation Inc., a Delaware corporation,
+          1 Corporate Plaza, New York, NY 10001
+
+CONTRACT VALUE:   USD 13,800,000 (Thirteen Million Eight Hundred Thousand Dollars)
+CONTRACT TERM:    48 months commencing April 1, 2026
+INITIAL TERM END: March 31, 2030
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. SERVICES
+NationalNet Solutions Corp. ("Supplier") shall provide Buyer with enterprise-grade wide-area network
+connectivity, unified communications, cloud-hosted contact center services, and managed security
+services as detailed in Schedule 1 (Service Description).
+
+2. PAYMENT TERMS
+2.1 The Buyer shall pay all valid invoices within forty-five (45) calendar days of the invoice date (Net 45).
+2.2 Invoices shall be issued monthly in arrears.
+2.3 Overdue amounts shall accrue interest at eighteen percent (18%) per annum, compounding monthly,
+    from the due date until the date of actual payment.
+2.4 Supplier reserves the right to suspend services without liability after sixty (60) days of
+    non-payment of undisputed invoices following written notice.
+
+3. TERM AND RENEWAL
+3.1 This Agreement commences April 1, 2026 for a fixed term of forty-eight (48) months ("Initial Term").
+3.2 This Agreement shall automatically renew for successive twelve (12) month terms unless Buyer
+    provides written notice of non-renewal at least one hundred and twenty (120) days prior to the
+    end of the then-current term.
+3.3 Supplier may modify service terms upon each renewal with thirty (30) days' notice to Buyer.
+
+4. TERMINATION
+4.1 Termination for Convenience: Buyer may terminate this Agreement by providing one hundred and
+    eighty (180) days' written notice. Early termination fees shall apply as set forth in Section 4.4.
+4.2 Termination for Cause: Either party may terminate for material breach that remains uncured for
+    forty-five (45) business days after written notice.
+4.3 Supplier may terminate immediately if Buyer becomes insolvent or files for bankruptcy protection.
+4.4 Early Termination Fee: If Buyer terminates for convenience during the Initial Term, Buyer shall
+    pay a fee equal to sixty percent (60%) of the remaining monthly recurring charges for the
+    balance of the Initial Term.
+
+5. MINIMUM TRAFFIC COMMITMENT
+5.1 Buyer commits to a minimum monthly traffic volume of sixty percent (60%) of the contracted
+    capacity ("Minimum Commitment").
+5.2 In any month where Buyer's actual usage falls below the Minimum Commitment, Buyer shall pay
+    charges as if the Minimum Commitment had been met.
+5.3 Minimum Commitment levels may be adjusted annually by Supplier with sixty (60) days' notice.
+
+6. PRICING AND PRICE REVIEW
+6.1 Monthly recurring charges are as specified in Schedule 2.
+6.2 Supplier may increase pricing annually by up to eight percent (8%) of the then-current monthly
+    recurring charges, with sixty (60) days' prior written notice to Buyer.
+6.3 Price adjustments are binding unless Buyer exercises its termination right under Section 4.1,
+    subject to the early termination fee in Section 4.4.
+
+7. SERVICE LEVELS
+7.1 Supplier targets network availability of 99.5% per calendar month.
+7.2 Service credits are Buyer's exclusive remedy for any service level failure.
+7.3 Credits shall not exceed ten percent (10%) of the affected month's MRC and are non-cumulative.
+7.4 Supplier's obligation to provide credits is conditioned on Buyer reporting outages within
+    twenty-four (24) hours of occurrence.
+
+8. LIMITATION OF LIABILITY
+8.1 Supplier's total aggregate liability to Buyer under this Agreement shall not exceed fifty percent
+    (50%) of the total charges paid by Buyer in the twelve (12) months preceding the event giving
+    rise to the claim.
+8.2 In no event shall Supplier be liable for indirect, incidental, consequential, special, exemplary,
+    or punitive damages of any kind, including lost profits or business interruption.
+8.3 The limitations in this Section apply regardless of the form of action and whether or not
+    Supplier has been advised of the possibility of such damages.
+
+9. DATA AND PRIVACY
+9.1 Supplier shall comply with applicable federal privacy laws, including the Electronic Communications
+    Privacy Act (ECPA) and the FTC Act.
+9.2 Supplier may analyze aggregated, anonymized network traffic data for network optimization,
+    capacity planning, and industry benchmarking purposes.
+9.3 Supplier may share de-identified, aggregated traffic statistics with industry partners and
+    analytics vendors for market research and service improvement.
+9.4 Buyer's individual call detail records shall not be sold to identifiable third-party competitors
+    without Buyer's prior written consent.
+
+10. INDEMNIFICATION
+10.1 Buyer shall defend, indemnify, and hold harmless Supplier and its officers, directors, employees,
+     and agents from any claims, damages, losses, and expenses arising from Buyer's use of the services.
+10.2 Supplier's indemnification obligations are limited to claims arising from Supplier's gross
+     negligence or willful misconduct.
+
+11. INTELLECTUAL PROPERTY
+11.1 All pre-existing intellectual property of each party remains the exclusive property of that party.
+11.2 Supplier retains all rights to tools, methodologies, and platforms used to deliver services.
+
+12. CONFIDENTIALITY
+12.1 Each party shall keep the other party's confidential information in strict confidence for the
+     term of this Agreement and for three (3) years following termination.
+
+13. DISPUTE RESOLUTION
+13.1 All disputes shall be resolved through binding arbitration administered by the American
+     Arbitration Association (AAA) under its Commercial Arbitration Rules.
+13.2 Arbitration shall take place in Chicago, Illinois. Arbitrator fees shall be split equally
+     between the parties regardless of outcome.
+13.3 This Agreement shall be governed by the laws of the State of Illinois.
+
+14. GENERAL PROVISIONS
+14.1 This Agreement is the entire agreement between the parties on its subject matter.
+14.2 Supplier reserves the right to modify these terms with thirty (30) days' written notice to Buyer.
+14.3 If any provision is unenforceable, remaining provisions continue in effect.
+
+EXECUTED by duly authorized representatives:
+
+For NationalNet Solutions Corp.:         For Acme Corporation Inc.:
+Signature: ___________________           Signature: ___________________
+Name:      Robert Kellerman               Name:      Jennifer Park
+Title:     Senior Vice President, Sales  Title:     Vice President, Procurement
+Date:      March 10, 2026                 Date:      March 10, 2026
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SCHEDULE 1 — SERVICE DESCRIPTION (Summary)
+Enterprise SD-WAN across 22 U.S. locations; unified communications for 1,200 users; cloud contact
+center (500 agent seats); managed firewall and DDoS protection; 24/7 NOC support.
+
+SCHEDULE 2 — PRICING SCHEDULE (Summary)
+Monthly Recurring Charge (MRC): USD 287,500
+One-time setup and migration fee: USD 00,000 (due on execution)
+Total 48-month contract value: USD 13,800,000
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

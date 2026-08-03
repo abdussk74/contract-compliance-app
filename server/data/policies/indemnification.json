@@ -1,0 +1,27 @@
+{
+  "policyId": "POL-INDEMNITY-001",
+  "title": "Indemnification Policy",
+  "version": "1.5",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Legal & Compliance",
+  "category": "indemnification",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Prohibition on Indemnifying Supplier Negligence",
+      "content": "Acme Corporation will not agree to indemnify any vendor or supplier for losses, claims, damages, or liabilities arising from the supplier's own negligence, willful misconduct, gross negligence, fraud, or breach of statutory duty. Indemnification clauses that explicitly include language such as 'including the Supplier's own negligence,' 'including acts or omissions of the Supplier,' or 'regardless of Supplier fault' are categorically unacceptable and constitute automatic grounds for contract rejection. This principle is fundamental to Acme's risk management framework and cannot be waived at any approval level."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Acceptable Standard Indemnification",
+      "content": "A standard mutual indemnification structure is acceptable where: (a) each party indemnifies the other for claims arising from that party's own breach of the agreement, negligence, or willful misconduct; (b) Acme indemnifies the supplier against third-party claims arising from Acme's misuse of the services in violation of the agreement; (c) the supplier indemnifies Acme against third-party IP infringement claims arising from the supplier's services. Indemnification obligations should be subject to: prompt written notice, cooperation in defense, and sole control of defense rights for the indemnifying party."
+    },
+    {
+      "sectionId": "3",
+      "heading": "Intellectual Property Indemnification",
+      "content": "Acme requires that vendors provide intellectual property indemnification covering claims that the vendor's services, software, or deliverables infringe any third-party patent, copyright, trademark, or trade secret rights. IP indemnification must cover defense costs as well as damages and settlements. Carve-outs for modifications made by Acme are acceptable. IP indemnification may not be capped below USD 1,000,000 or 100% of annual fees, whichever is greater. Contracts without IP indemnification require General Counsel approval."
+    }
+  ]
+}

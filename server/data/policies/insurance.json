@@ -1,0 +1,27 @@
+{
+  "policyId": "POL-INSURANCE-001",
+  "title": "Vendor Insurance Requirements Policy",
+  "version": "1.0",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Risk & Compliance",
+  "category": "insurance",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Minimum Insurance Coverage Requirements",
+      "content": "All vendors providing services to Acme Corporation must maintain at minimum: (a) Commercial General Liability insurance with limits of no less than USD 2,000,000 per occurrence and USD 5,000,000 aggregate; (b) Professional Liability (Errors & Omissions) insurance with limits of no less than USD 2,000,000 per claim; (c) Workers' Compensation insurance as required by applicable law. Vendors with contract values exceeding USD 1,000,000 must additionally maintain Umbrella/Excess Liability coverage of at least USD 10,000,000. Contracts that do not require vendors to carry insurance are HIGH risk."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Cyber Liability Insurance",
+      "content": "Any vendor processing, storing, or transmitting Acme data (including employee or customer PII) must carry Cyber Liability (Technology E&O) insurance with limits of no less than USD 5,000,000 per occurrence. Acme must be named as an Additional Insured on the vendor's cyber liability policy. Vendors with current SOC 2 Type II certification may qualify for a reduced minimum of USD 2,000,000 with CISO approval. The absence of any cyber liability insurance for data-handling vendors is a CRITICAL finding requiring contract rejection."
+    },
+    {
+      "sectionId": "3",
+      "heading": "Evidence of Insurance and Renewal",
+      "content": "Vendors must provide current Certificates of Insurance (ACORD 25 or equivalent) prior to contract execution and annually upon renewal. Certificates must name Acme Corporation as an Additional Insured for General Liability and Cyber coverages. Vendors must provide thirty (30) days prior written notice to Acme in the event of cancellation, material reduction, or non-renewal of any required coverage. Failure to maintain required insurance is a material breach allowing immediate termination."
+    }
+  ]
+}

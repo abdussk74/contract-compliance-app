@@ -1,0 +1,32 @@
+{
+  "policyId": "POL-LIABILITY-001",
+  "title": "Supplier Liability Cap Policy",
+  "version": "2.1",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Legal & Compliance",
+  "category": "liability",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Minimum Acceptable Liability Cap",
+      "content": "Acme Corporation requires that all vendor contracts contain a supplier liability cap of no less than USD 5,000,000 or one hundred percent (100%) of the total charges paid by Acme in the twelve months preceding the claim, whichever is greater. A fixed liability cap below USD 50,000 is categorically unacceptable and constitutes automatic grounds for contract rejection. Fixed caps between USD 50,000 and USD 5,000,000 require VP of Procurement and General Counsel approval before execution."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Percentage-Based Liability Caps",
+      "content": "Percentage-based liability caps tied to annual contract value are preferred over fixed monetary caps because they scale with the commercial relationship. A cap of 100% of twelve-month fees is the Acme standard and is acceptable for contracts of any value. Caps below 50% of twelve-month fees require escalation to the CFO. Caps below 25% are not permissible without Board approval."
+    },
+    {
+      "sectionId": "3",
+      "heading": "Mandatory Carve-Outs",
+      "content": "The following categories of liability must be carved out from any limitation of liability clause and must remain uncapped: (a) gross negligence or willful misconduct by either party; (b) fraud or fraudulent misrepresentation; (c) death or personal injury caused by negligence; (d) breach of confidentiality obligations; (e) intellectual property infringement indemnification obligations; (f) breach of applicable data protection law including CCPA/CPRA. Contracts that cap these categories are subject to mandatory legal review and will typically be rejected."
+    },
+    {
+      "sectionId": "4",
+      "heading": "Service Credits vs General Liability",
+      "content": "Service credit provisions for SLA failures are not the same as the general liability cap and must not be treated as such. A contract may have a small service credit pool (e.g., capped at one month's fees) while maintaining a separate general liability cap of 100% of annual fees. Reviewers must evaluate these two provisions independently. A service credit cap alone does not satisfy Acme's liability protection requirements."
+    }
+  ]
+}

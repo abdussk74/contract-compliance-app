@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contract Compliance AI — Acme Corporation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo-wrap">
+    <div class="logo">&#128196; Acme Contract Compliance AI</div>
+    <div class="sub">Agentic AI Platform — Powered by OpenAI GPT-4o-mini</div>
+  </div>
+  <div class="live-dot">
+    <span class="dot"></span>
+    <span style="font-size:12px;color:#86EFAC;font-weight:600">Live</span>
+  </div>
+</header>
+
+<!-- Status legend -->
+<div class="status-legend">
+  <span class="sl-label">Decisions:</span>
+  <span class="sl-item sl-approved">&#10003; Approved</span>
+  <span class="sl-item sl-exception">&#9888; Approved with Exception</span>
+  <span class="sl-item sl-escalated">&#128100; Human Review</span>
+  <span class="sl-item sl-rejected">&#10007; Rejected</span>
+</div>
+
+<!-- Role selector bar -->
+<div class="role-bar">
+  <span class="role-bar-label">Your role:</span>
+  <div id="role-procurement" class="role-card active-procurement" onclick="selectRole('procurement')">
+    <div class="role-icon">&#128230;</div>
+    <div class="role-body">
+      <div class="role-title">Procurement</div>
+      <div class="role-desc">Submit contracts for analysis</div>
+    </div>
+    <div class="role-check">&#10003;</div>
+  </div>
+  <div id="role-legal" class="role-card" onclick="selectRole('legal')">
+    <div class="role-icon">&#9878;</div>
+    <div class="role-body">
+      <div class="role-title">Legal</div>
+      <div class="role-desc">Review and approve legal findings</div>
+    </div>
+    <div class="role-check">&#10003;</div>
+  </div>
+  <div id="role-supervisor" class="role-card" onclick="selectRole('supervisor')">
+    <div class="role-icon">&#128269;</div>
+    <div class="role-body">
+      <div class="role-title">Supervisor</div>
+      <div class="role-desc">View all reviews and re-run analyses</div>
+    </div>
+    <div class="role-check">&#10003;</div>
+  </div>
+</div>
+
+<!-- Contract tabs bar -->
+<div class="tab-bar">
+  <span class="tab-bar-label">Contracts:</span>
+  <button id="tab-A" class="tab" onclick="loadContract('A')">
+    <div class="tab-letter" style="background:rgba(22,163,74,.15);color:#16A34A">A</div>
+    <div class="tab-info">
+      <div class="tab-vendor">ClearPath IT Services</div>
+      <div class="tab-detail">USD 250k &middot; 24 mo &middot; Compliant</div>
+    </div>
+    <span id="pill-A" class="tab-pill pill-A">APPROVED</span>
+  </button>
+  <button id="tab-B" class="tab" onclick="loadContract('B')">
+    <div class="tab-letter" style="background:rgba(217,119,6,.15);color:#D97706">B</div>
+    <div class="tab-info">
+      <div class="tab-vendor">NationalNet Solutions Corp.</div>
+      <div class="tab-detail">USD 300k &middot; 36 mo &middot; Issues</div>
+    </div>
+    <span id="pill-B" class="tab-pill pill-B">REVIEW</span>
+  </button>
+  <button id="tab-C" class="tab" onclick="loadContract('C')">
+    <div class="tab-letter" style="background:rgba(220,38,38,.15);color:#DC2626">C</div>
+    <div class="tab-info">
+      <div class="tab-vendor">NextGen Telecom Ventures</div>
+      <div class="tab-detail">USD 1.8M &middot; 60 mo &middot; Critical violations</div>
+    </div>
+    <span id="pill-C" class="tab-pill pill-C">REJECTED</span>
+  </button>
+</div>
+
+<!-- Main workspace -->
+<div class="workspace">
+
+  <!-- LEFT COLUMN -->
+  <div style="display:flex;flex-direction:column;gap:16px">
+
+    <!-- Contract editor -->
+    <div class="card">
+      <div class="card-hd">
+        <h3>&#128196; Contract Text</h3>
+        <span id="preview-chars" class="hd-sub"></span>
+      </div>
+      <div class="card-bd">
+        <textarea class="contract-textarea" id="contract-text" rows="16"
+          placeholder="Load a demo contract above, or paste contract text here…"></textarea>
+      </div>
+    </div>
+
+    <!-- Submission settings -->
+    <div class="card">
+      <div class="card-hd">
+        <h3>&#9881; Analysis Settings</h3>
+      </div>
+      <div class="card-bd">
+        <div class="form-row">
+          <div class="field">
+            <label for="inp-vendor">Vendor Name</label>
+            <input type="text" id="inp-vendor" placeholder="ClearPath IT Services">
+          </div>
+          <div class="field">
+            <label for="inp-value">Contract Value (USD)</label>
+            <input type="number" id="inp-value" placeholder="250000" min="0">
+          </div>
+          <div class="field">
+            <label for="inp-id">Contract ID</label>
+            <input type="text" id="inp-id" placeholder="CTR-2026-A01">
+          </div>
+          <div class="field">
+            <label for="inp-by">Submitted By</label>
+            <input type="email" id="inp-by" placeholder="procurement@acme.com">
+          </div>
+        </div>
+        <button class="btn-submit" id="submit-btn" onclick="submitReview()" disabled>
+          &#9889; Analyse Contract
+        </button>
+        <div class="loading" id="loading-state">
+          <div class="spinner"></div>
+          <div>
+            <p>Agentic AI is analysing the contract&hellip;</p>
+            <small>Extracting clauses &#8594; Risk scoring &#8594; Policy check &#8594; Decision</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Metrics dashboard -->
+    <div class="card">
+      <div class="card-hd">
+        <h3>&#128200; Platform Metrics</h3>
+        <span class="hd-sub">Session counters</span>
+      </div>
+      <div class="card-bd">
+        <div id="metrics-dashboard" style="display:none"></div>
+        <p id="metrics-empty" style="color:var(--g400);font-size:13px;margin:0">
+          Submit an analysis to see session metrics
+        </p>
+      </div>
+    </div>
+
+    <!-- Supervisor: past reviews (hidden by default) -->
+    <div id="past-reviews-card" class="card" style="display:none">
+      <div class="card-hd">
+        <h3>&#128203; Recent Reviews</h3>
+        <button class="btn-sm" onclick="loadPastReviews()">&#8635; Refresh</button>
+      </div>
+      <div class="card-bd">
+        <div id="past-reviews-list">
+          <p style="color:var(--g400);font-size:13px;margin:0">No reviews yet</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT COLUMN: Results -->
+  <div>
+    <div class="card">
+      <div class="card-hd">
+        <h3>&#128202; Compliance Decision</h3>
+        <span id="result-id-badge" style="font-size:11px;font-weight:700;background:var(--g100);padding:2px 8px;border-radius:10px;color:var(--g500);font-family:monospace"></span>
+      </div>
+      <div class="card-bd">
+
+        <!-- Placeholder -->
+        <div id="placeholder" class="placeholder">
+          <div class="ph-icon">&#128203;</div>
+          <p>No analysis yet</p>
+          <small>Load a demo contract and click <strong>Analyse Contract</strong></small>
+        </div>
+
+        <!-- Result content (written by renderResult) -->
+        <div id="result-content" style="display:none"></div>
+
+      </div>
+    </div>
+  </div>
+
+</div><!-- .workspace -->
+
+<footer>
+  Acme Contract Compliance AI &mdash; Agentic AI Reference Implementation &middot;
+  <span style="color:#64748B">DEMO — Not production-ready. See docs/production-readiness.md</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

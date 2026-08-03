@@ -1,0 +1,27 @@
+{
+  "policyId": "POL-PRICING-001",
+  "title": "Price Increase and Escalation Policy",
+  "version": "1.1",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Finance",
+  "category": "price-increases",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Maximum Acceptable Annual Price Increase",
+      "content": "Acme Corporation's standard maximum acceptable annual price increase is the lesser of five percent (5%) or the percentage change in the Consumer Price Index for All Urban Consumers (CPI-U) for the preceding 12 months. Price increase caps between 5% and 10% per annum require VP Finance approval. Price increase caps between 10% and 20% per annum require CFO approval. Price increases exceeding 20% per annum, or contracts with no cap on price increases (unlimited price escalation), are subject to automatic rejection. Uncapped or unlimited price increase rights create unacceptable long-term financial exposure."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Notice Requirements for Price Increases",
+      "content": "Vendors must provide a minimum of 60 days' written notice before any price increase takes effect. Acme must retain the right to reject price increases above the contractual cap and terminate with a reasonable notice period (not exceeding 90 days) without financial penalty if the supplier imposes increases above the agreed cap. Contracts that allow price changes with fewer than 30 days' notice are unacceptable. Contracts allowing unilateral price changes with no notice are automatically rejected."
+    },
+    {
+      "sectionId": "3",
+      "heading": "Unilateral Modification of Service Terms",
+      "content": "Contracts containing unilateral modification clauses that allow the supplier to change service terms, pricing, or material conditions by providing notice only (without Acme consent) create illusory contract obligations and are subject to mandatory Legal review. Such clauses may render the supplier's obligations illusory under contract law (lack of mutuality of obligation). Acme must retain the right to reject material changes and exit the contract without penalty if unilateral changes are commercially unacceptable."
+    }
+  ]
+}

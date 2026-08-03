@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acme Contract Compliance AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo-wrap">
+    <div class="logo">&#128196; Acme Contract Compliance AI</div>
+    <div class="sub">Multi-Agent Review Platform &mdash; GPT-4o-mini + ChromaDB RAG</div>
+  </div>
+  <div class="live-dot">Phase 2 Live</div>
+</header>
+
+<!-- Role selector -->
+<div class="role-bar">
+  <div class="role-bar-label">Your Role</div>
+  <div class="role-card role-procurement active-procurement" onclick="selectRole('procurement')" id="role-procurement">
+    <div class="role-icon">&#128203;</div>
+    <div class="role-body">
+      <div class="role-title">Procurement Officer</div>
+      <div class="role-desc">Submits contracts · sees full AI decision and per-agent risk breakdown</div>
+      <div class="role-tags"><span class="role-tag">Submit contract</span><span class="role-tag">View decision</span></div>
+    </div>
+    <div class="role-check">&#10003;</div>
+  </div>
+  <div class="role-card role-legal" onclick="selectRole('legal')" id="role-legal">
+    <div class="role-icon">&#9878;</div>
+    <div class="role-body">
+      <div class="role-title">Legal Reviewer</div>
+      <div class="role-desc">Submits contracts with legal context · AI agents see "legal" role and weight legal clauses higher</div>
+      <div class="role-tags"><span class="role-tag">Submit contract</span><span class="role-tag">Legal context</span></div>
+    </div>
+    <div class="role-check">&#10003;</div>
+  </div>
+  <div class="role-card role-supervisor" onclick="selectRole('supervisor')" id="role-supervisor">
+    <div class="role-icon">&#128737;</div>
+    <div class="role-body">
+      <div class="role-title">Supervisor (Human)</div>
+      <div class="role-desc">Sees all past reviews · can re-run any contract through the full AI pipeline again</div>
+      <div class="role-tags"><span class="role-tag">All past reviews</span><span class="role-tag">Re-run review</span></div>
+    </div>
+    <div class="role-check">&#10003;</div>
+  </div>
+</div>
+
+<!-- Contract tabs -->
+<div class="tab-bar">
+  <div class="tab-bar-label">Demo Contracts</div>
+  <div class="tab active" id="tab-A" onclick="loadContract('A')">
+    <div class="tab-letter" style="background:rgba(22,163,74,.15);color:#16A34A">A</div>
+    <div class="tab-info">
+      <div class="tab-vendor">ClearPath IT Services</div>
+      <div class="tab-detail">USD 250,000 · 24 months · Low Risk</div>
+    </div>
+    <span class="tab-pill pill-A" id="pill-A"></span>
+  </div>
+  <div class="tab" id="tab-B" onclick="loadContract('B')">
+    <div class="tab-letter" style="background:rgba(217,119,6,.15);color:#D97706">B</div>
+    <div class="tab-info">
+      <div class="tab-vendor">NationalNet Solutions</div>
+      <div class="tab-detail">USD 300,000 · 36 months · Medium Risk</div>
+    </div>
+    <span class="tab-pill pill-B" id="pill-B"></span>
+  </div>
+  <div class="tab" id="tab-C" onclick="loadContract('C')">
+    <div class="tab-letter" style="background:rgba(220,38,38,.15);color:#DC2626">C</div>
+    <div class="tab-info">
+      <div class="tab-vendor">PrimeLink Networks</div>
+      <div class="tab-detail">USD 500,000 · 48 months · High Risk</div>
+    </div>
+    <span class="tab-pill pill-C" id="pill-C"></span>
+  </div>
+</div>
+
+<!-- Status legend -->
+<div class="status-legend">
+  <span class="sl-label">Decision outcomes:</span>
+  <span class="sl-item sl-approved">Approved — AI found no significant risk; auto-approved</span>
+  <span class="sl-item sl-exception">Approved with Review — minor issues; proceed with caution</span>
+  <span class="sl-item sl-escalated">Escalated — risk too high for AI to approve; a human must decide</span>
+  <span class="sl-item sl-rejected">Rejected — critical violations; contract cannot proceed</span>
+</div>
+
+<!-- Workspace -->
+<div class="workspace">
+
+  <!-- LEFT: Input -->
+  <div class="left-col">
+
+    <div class="card">
+      <div class="card-hd">
+        <span>&#128196;</span>
+        <h3>Contract Text</h3>
+        <span class="hd-sub" id="preview-chars"></span>
+      </div>
+      <div class="card-bd" style="padding:14px 16px">
+        <textarea id="contract-text" class="contract-textarea"
+          placeholder="Paste contract text here, or click a demo contract above…"></textarea>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px">
+      <div class="card-hd"><span>&#9881;</span><h3>Submission Details</h3></div>
+      <div class="card-bd">
+        <div class="form-row">
+          <div class="field">
+            <label for="inp-vendor">Vendor Name</label>
+            <input id="inp-vendor" type="text" placeholder="e.g. ClearPath IT Services">
+          </div>
+          <div class="field">
+            <label for="inp-value">Contract Value (USD)</label>
+            <input id="inp-value" type="number" placeholder="e.g. 250000" min="0">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="inp-id">Contract ID</label>
+            <input id="inp-id" type="text" placeholder="CTR-2026-001">
+          </div>
+          <div class="field">
+            <label for="inp-by">Your Email</label>
+            <input id="inp-by" type="email" placeholder="you@acme.com">
+          </div>
+        </div>
+
+        <button class="btn-submit" id="submit-btn" onclick="submitReview()" disabled>
+          <span id="btn-icon">&#9889;</span>
+          <span id="btn-text">Run Agentic Review</span>
+        </button>
+
+        <div class="loading" id="loading-state">
+          <div class="spinner"></div>
+          <div>
+            <p id="loading-msg">Supervisor Agent is coordinating…</p>
+            <small id="loading-sub">This takes 30–90 seconds &middot; 4 specialist agents running in sequence</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT: Results -->
+  <div class="right-col">
+
+    <div class="card" style="min-height:520px">
+      <div class="card-hd">
+        <span>&#128202;</span>
+        <h3>Review Decision</h3>
+        <span id="result-id-badge" class="hd-sub"></span>
+      </div>
+      <div class="card-bd" id="result-area">
+
+        <div class="placeholder" id="placeholder">
+          <div class="ph-icon">&#128203;</div>
+          <p>No review yet</p>
+          <small>Select a contract above and click <strong>Run Agentic Review</strong></small>
+        </div>
+
+        <div id="result-content" style="display:none"></div>
+
+      </div>
+    </div>
+
+    <!-- Past reviews (supervisor only) -->
+    <div class="card" id="past-reviews-card" style="margin-top:16px;display:none">
+      <div class="card-hd">
+        <span>&#128196;</span>
+        <h3>Past Reviews</h3>
+        <button class="btn-sm" onclick="loadPastReviews()">&#8635; Refresh</button>
+      </div>
+      <div id="past-reviews-list" class="card-bd">
+        <p style="color:var(--g400);font-size:13px">Loading…</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  Acme Contract Compliance AI &mdash; Phase 2 Agentic Platform &middot; GPT-4o-mini &middot; ChromaDB RAG
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

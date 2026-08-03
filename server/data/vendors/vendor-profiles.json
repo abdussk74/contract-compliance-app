@@ -1,0 +1,112 @@
+{
+  "vendors": {
+    "clearpath-communications-inc": {
+      "vendorId": "VND-001",
+      "name": "ClearPath Communications Inc.",
+      "aliases": ["ClearPath", "ClearPath Communications"],
+      "riskRating": "LOW",
+      "riskRationale": "Long-standing vendor with clean compliance history and current security certification.",
+      "securityAssessment": {
+        "status": "CURRENT",
+        "type": "SOC 2 Type II",
+        "completedDate": "2025-09-15",
+        "expiryDate": "2026-09-15",
+        "assessorFirm": "Deloitte & Touche LLP",
+        "findings": "No material findings. Minor observations remediated."
+      },
+      "financialHealth": {
+        "rating": "STABLE",
+        "creditRating": "BBB+",
+        "lastReviewDate": "2025-06-01"
+      },
+      "knownIncidents": [],
+      "priorContracts": ["CTR-2024-003", "CTR-2025-017"],
+      "sanctionsScreening": {
+        "status": "CLEAR",
+        "lastChecked": "2026-01-10"
+      },
+      "notes": "Preferred vendor for managed WAN services. Consistently meets SLA commitments."
+    },
+    "nationalnet-solutions-corp": {
+      "vendorId": "VND-002",
+      "name": "NationalNet Solutions Corp.",
+      "aliases": ["NationalNet", "NationalNet Solutions"],
+      "riskRating": "MEDIUM",
+      "riskRationale": "One historical billing dispute resolved; security assessment approaching renewal. Generally reliable.",
+      "securityAssessment": {
+        "status": "CURRENT",
+        "type": "SOC 2 Type II",
+        "completedDate": "2025-08-20",
+        "expiryDate": "2026-08-20",
+        "assessorFirm": "KPMG LLP",
+        "findings": "Two medium findings related to access control review frequency. Remediation plan accepted."
+      },
+      "financialHealth": {
+        "rating": "STABLE",
+        "creditRating": "BBB",
+        "lastReviewDate": "2025-05-15"
+      },
+      "knownIncidents": [
+        {
+          "incidentId": "INC-2024-007",
+          "date": "2024-03-12",
+          "type": "BILLING_DISPUTE",
+          "description": "Vendor overbilled for minimum spend commitment by USD 142,000. Resolved via credit note after 45 days.",
+          "status": "RESOLVED",
+          "resolution": "Full credit issued. Billing controls improved."
+        }
+      ],
+      "priorContracts": ["CTR-2023-044"],
+      "sanctionsScreening": {
+        "status": "CLEAR",
+        "lastChecked": "2026-01-10"
+      },
+      "notes": "Satisfactory performance. Auto-renewal traps in prior contract noted — procurement team must set calendar reminders."
+    },
+    "primelink-telecom-llc": {
+      "vendorId": "VND-003",
+      "name": "PrimeLink Telecom LLC",
+      "aliases": ["PrimeLink", "PrimeLink Telecom"],
+      "riskRating": "HIGH",
+      "riskRationale": "Expired security assessment, two unresolved incidents, no prior Acme contract relationship. High risk profile.",
+      "securityAssessment": {
+        "status": "EXPIRED",
+        "type": "SOC 2 Type II",
+        "completedDate": "2024-05-10",
+        "expiryDate": "2025-05-10",
+        "assessorFirm": "BDO USA LLP",
+        "findings": "Three high-severity findings noted: inadequate encryption at rest, insufficient access logging, lack of formal incident response plan. Remediation status unknown."
+      },
+      "financialHealth": {
+        "rating": "WATCH",
+        "creditRating": "BB-",
+        "lastReviewDate": "2025-04-01",
+        "notes": "Under review following leadership changes and reported revenue decline."
+      },
+      "knownIncidents": [
+        {
+          "incidentId": "INC-2023-012",
+          "date": "2023-07-22",
+          "type": "DATA_BREACH",
+          "description": "Customer call records for an undisclosed client were exposed due to misconfigured cloud storage. Affected records included metadata but not call content.",
+          "status": "CLOSED",
+          "resolution": "Vendor notified affected clients. State AG investigation closed without action."
+        },
+        {
+          "incidentId": "INC-2024-019",
+          "date": "2024-09-05",
+          "type": "SERVICE_OUTAGE",
+          "description": "Multi-region outage lasting 14 hours due to BGP routing misconfiguration. Multiple enterprise clients impacted.",
+          "status": "CLOSED",
+          "resolution": "Root cause remediated. Post-incident review shared with clients under NDA."
+        }
+      ],
+      "priorContracts": [],
+      "sanctionsScreening": {
+        "status": "CLEAR",
+        "lastChecked": "2026-01-10"
+      },
+      "notes": "NEW VENDOR — no prior Acme relationship. Expired security assessment and high-severity prior findings require mandatory CISO review before any contract can proceed. Recommend requesting updated SOC 2 report before execution."
+    }
+  }
+}

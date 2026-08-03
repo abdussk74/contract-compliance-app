@@ -1,0 +1,37 @@
+# Environment — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Runtime / generated
+storage/
+logs/
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ChromaDB runtime data
+chroma/
+chroma-data/
+
+# Package archives
+*.zip
+
+# Evaluation reports (generated)
+evaluation/reports/

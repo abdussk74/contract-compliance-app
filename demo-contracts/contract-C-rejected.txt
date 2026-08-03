@@ -1,0 +1,154 @@
+TELECOMMUNICATIONS & DATA SERVICES FRAMEWORK AGREEMENT
+Contract Reference: CTR-2026-099
+Date: April 28, 2026
+
+PARTIES
+Supplier: PrimeLink Telecom LLC, a Nevada limited liability company,
+          8700 Sunset Road, Suite 300, Las Vegas, NV 89101
+Buyer:    Acme Corporation Inc., a Delaware corporation,
+          1 Corporate Plaza, New York, NY 10001
+
+CONTRACT VALUE:   USD 13,500,000 (Thirteen Million Five Hundred Thousand Dollars)
+CONTRACT TERM:    60 months commencing June 1, 2026
+INITIAL TERM END: May 31, 2031
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. SERVICES
+PrimeLink Telecom LLC ("Supplier") shall provide Buyer with long-haul fiber connectivity, carrier-grade
+voice termination, data center colocation, and associated managed services as specified in Schedule 1.
+
+2. PAYMENT TERMS
+2.1 The Buyer shall pay all valid invoices within thirty (30) calendar days of the invoice date.
+2.2 Invoices shall be issued monthly in advance on the first business day of each calendar month.
+2.3 Late payment interest shall accrue at twenty-four percent (24%) per annum, compounding daily,
+    on all overdue balances from the due date until payment in full.
+2.4 Supplier may charge a USD 500 administrative fee per returned payment or failed ACH transaction.
+2.5 Buyer shall reimburse Supplier for all collection costs, including attorneys' fees, incurred in
+    recovering overdue amounts.
+
+3. TERM AND RENEWAL
+3.1 This Agreement commences June 1, 2026 for an initial term of sixty (60) months ("Initial Term").
+3.2 This Agreement shall automatically renew for successive twenty-four (24) month terms unless either
+    party provides written notice of non-renewal at least one hundred and eighty (180) days prior to
+    the end of the then-current term. Notice must be sent via certified mail to Supplier's registered
+    address; email notice is not accepted for this purpose.
+3.3 Supplier may revise service terms, pricing, and conditions at each renewal with thirty (30) days' notice.
+
+4. TERMINATION
+4.1 Buyer Termination: Buyer shall have NO right to terminate this Agreement for convenience during
+    the Initial Term under any circumstances. The Initial Term is non-cancellable and irrevocable
+    from Buyer's perspective.
+4.2 Supplier Termination: Supplier may terminate this Agreement immediately and without penalty upon
+    thirty (30) days' written notice to Buyer for any reason, including Supplier's business decision
+    to discontinue services, change business direction, or for commercial reasons.
+4.3 If Supplier terminates under Section 4.2, Buyer's sole remedy is a refund of prepaid charges
+    for services not yet delivered as of the termination date.
+4.4 Upon expiration or termination for any reason, Buyer shall remain liable for all outstanding
+    charges through the end of the current billing cycle.
+
+5. PRICING AND PRICE REVIEW
+5.1 Monthly recurring charges are as specified in Schedule 2.
+5.2 Supplier shall have the absolute and unrestricted right to increase pricing at any time and by
+    any amount with thirty (30) days' prior written notice to Buyer.
+5.3 Buyer's continued use of services following a price increase notification shall constitute
+    unconditional acceptance of the new pricing. There is no cap on price increases.
+5.4 Supplier may also impose new fees, surcharges, and cost recovery charges at any time with
+    thirty (30) days' notice, which shall be added to Buyer's monthly invoice.
+
+6. SERVICE LEVELS
+6.1 Supplier shall use commercially reasonable efforts to maintain network availability.
+6.2 In no event shall Supplier's service credit liability exceed USD 500 per month regardless of
+    the duration or severity of any outage or service failure.
+6.3 Service credits are Buyer's sole and exclusive remedy for any and all service failures, outages,
+    degradations, or interruptions, however caused.
+6.4 Supplier makes no warranty, express or implied, regarding network availability, performance,
+    or fitness for any particular purpose.
+
+7. LIMITATION OF LIABILITY
+7.1 Supplier's total aggregate liability to Buyer under this Agreement, regardless of the nature
+    or number of claims, shall not exceed USD 5,000 (Five Thousand Dollars).
+7.2 Supplier shall not be liable for: (a) any service interruption or degradation regardless of
+    cause or duration; (b) loss of Buyer's data; (c) any indirect, incidental, consequential,
+    special, or punitive damages; (d) lost profits, revenue, business opportunity, or goodwill;
+    (e) damages arising from third-party claims; or (f) any other losses of any kind.
+7.3 These limitations apply regardless of the legal theory (contract, tort, strict liability, statute,
+    or otherwise) and even if Supplier has been advised of the possibility of such damages.
+
+8. DATA USE AND MONETIZATION
+8.1 Buyer acknowledges and agrees that Supplier may collect, aggregate, analyze, and use Buyer's
+    call detail records, network traffic data, usage patterns, and associated metadata.
+8.2 Supplier may share, license, sell, or transfer Buyer's call records and traffic data to third
+    parties, including but not limited to data brokers, market research firms, analytics companies,
+    and telecommunications competitors, for commercial purposes and without further notice to Buyer.
+8.3 Buyer irrevocably consents to such data transfers and waives any right to object to or seek
+    compensation for Supplier's monetization of Buyer's data.
+8.4 Supplier's data practices are subject to Supplier's Privacy Policy, which Supplier may amend
+    unilaterally at any time without notice to Buyer.
+
+9. INDEMNIFICATION
+9.1 Buyer shall defend, indemnify, and hold harmless Supplier, its members, managers, officers,
+    employees, agents, and successors from and against any and all claims, suits, demands, damages,
+    losses, liabilities, costs, and expenses (including attorneys' fees) arising from:
+    (a) Buyer's use or misuse of the services;
+    (b) Buyer's breach of this Agreement;
+    (c) any act or omission of Buyer or its employees, contractors, or agents;
+    (d) any acts, omissions, negligence, errors, or willful misconduct of Supplier or its
+        personnel in connection with the delivery of services under this Agreement, including
+        the Supplier's own negligence; and
+    (e) any third-party claims relating to Buyer's telecommunications activities.
+9.2 Supplier's indemnification obligations to Buyer are expressly excluded and Supplier shall have
+    no obligation to defend or indemnify Buyer under any circumstances.
+
+10. INTELLECTUAL PROPERTY
+10.1 Supplier retains all rights to its network infrastructure, software, configurations, and
+     proprietary methods. Buyer acquires no ownership rights of any kind.
+10.2 Any feedback, suggestions, or improvement requests provided by Buyer shall become the sole
+     property of Supplier without compensation to Buyer.
+
+11. CONFIDENTIALITY
+11.1 Buyer shall keep all Supplier technical, commercial, and operational information strictly
+     confidential. This obligation has no expiry date.
+11.2 Supplier has no confidentiality obligation to Buyer with respect to Buyer's data or information.
+
+12. UNILATERAL MODIFICATION
+12.1 Supplier reserves the right to amend, modify, or replace any term of this Agreement at any
+     time with thirty (30) days' written notice to Buyer.
+12.2 Buyer's continued use of services after the effective date of any modification constitutes
+     full and unconditional acceptance of the modified terms.
+12.3 Buyer has no right to reject modifications; the sole option upon modification is termination,
+     which remains subject to Section 4.1 during the Initial Term.
+
+13. DISPUTE RESOLUTION
+13.1 All disputes arising from this Agreement shall be resolved exclusively through binding
+     arbitration conducted by a single arbitrator selected solely by Supplier.
+13.2 Arbitration shall take place in Las Vegas, Nevada, at Buyer's sole cost and expense, including
+     all filing fees, arbitrator fees, and facility costs.
+13.3 Buyer irrevocably waives any right to participate in any class action or consolidated
+     arbitration proceeding.
+13.4 This Agreement shall be governed by the laws of the State of Nevada.
+
+14. GENERAL PROVISIONS
+14.1 This Agreement supersedes all prior agreements on its subject matter.
+14.2 If any provision is found invalid, the remaining provisions continue in effect.
+14.3 Supplier's failure to enforce any right shall not constitute a waiver of that right.
+14.4 This Agreement may be assigned by Supplier without Buyer's consent.
+
+EXECUTED by authorized representatives:
+
+For PrimeLink Telecom LLC:               For Acme Corporation Inc.:
+Signature: ___________________           Signature: ___________________
+Name:      Craig Fontaine                 Name:      Jennifer Park
+Title:     Managing Director              Title:     Vice President, Procurement
+Date:      April 28, 2026                 Date:      April 28, 2026
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SCHEDULE 1 — SERVICE DESCRIPTION (Summary)
+Long-haul fiber connectivity (10 Gbps dedicated); carrier voice termination (5M minutes/month);
+colocation (20U rack space, Las Vegas data center); basic network monitoring.
+
+SCHEDULE 2 — PRICING SCHEDULE (Summary)
+Monthly Recurring Charge (MRC): USD 225,000
+Setup fee: USD 00,000 (due on execution)
+Total 60-month contract value: USD 13,500,000
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

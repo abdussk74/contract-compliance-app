@@ -1,0 +1,27 @@
+{
+  "policyId": "POL-DISPUTE-001",
+  "title": "Dispute Resolution and Arbitration Policy",
+  "version": "1.0",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Legal & Compliance",
+  "category": "dispute-resolution",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Preferred Dispute Resolution Sequence",
+      "content": "Acme's preferred dispute resolution sequence is: (1) good-faith negotiation between designated representatives for at least thirty (30) days; (2) non-binding mediation under JAMS rules if negotiation fails; (3) binding arbitration under JAMS Comprehensive Arbitration Rules or AAA Commercial Arbitration Rules as a final step. Contracts that skip negotiation and mediation and proceed directly to litigation are acceptable but suboptimal. Contracts requiring litigation as the primary dispute mechanism before arbitration are acceptable in California and New York jurisdictions."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Mandatory Arbitration Clauses",
+      "content": "Mandatory binding arbitration clauses are acceptable provided they: (a) designate JAMS or AAA as the arbitration body; (b) specify a US-based venue; (c) allow both parties to seek emergency injunctive relief without waiving arbitration rights; and (d) do not prevent Acme from joining related proceedings. Offshore arbitration bodies (LCIA, ICC, SIAC) require General Counsel approval. Arbitration that prohibits class actions or joinder is acceptable."
+    },
+    {
+      "sectionId": "3",
+      "heading": "Penalty Clauses and Liquidated Damages",
+      "content": "Penalty clauses where the vendor may levy liquidated damages on Acme for breach (other than payment defaults) are a HIGH risk. Liquidated damages clauses must represent a genuine pre-estimate of loss, not a penalty. Termination fees exceeding 25% of the remaining contract value are unacceptable and constitute grounds for rejection under Acme's procurement policy. Automatic acceleration of the entire contract value on default is categorically rejected."
+    }
+  ]
+}

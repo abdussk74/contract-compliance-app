@@ -1,0 +1,142 @@
+MASTER SERVICES AGREEMENT
+Contract Reference: CTR-2026-001
+Date: January 15, 2026
+
+PARTIES
+Supplier: ClearPath Communications Inc., a Delaware corporation,
+          500 Technology Drive, Suite 200, Austin, TX 78701
+Buyer:    Acme Corporation Inc., a Delaware corporation,
+          1 Corporate Plaza, New York, NY 10001
+
+CONTRACT VALUE:   USD 3,250,000 (Three Million Two Hundred and Fifty Thousand Dollars)
+CONTRACT TERM:    36 months commencing February 1, 2026
+INITIAL TERM END: January 31, 2029
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. SERVICES
+ClearPath Communications Inc. ("Supplier") shall provide the Buyer with managed wide-area network
+connectivity, voice over IP telephony, and associated professional services as detailed in Schedule 1
+(Service Description) attached hereto and incorporated by reference.
+
+2. PAYMENT TERMS
+2.1 The Buyer shall pay all valid invoices within thirty (30) calendar days of the invoice date (Net 30).
+2.2 Invoices shall be issued monthly in arrears on the first business day of each calendar month.
+2.3 Late payment interest shall accrue at one and one-half percent (1.5%) above the Federal Funds Rate,
+    compounding monthly, on any undisputed overdue balances.
+2.4 The Supplier's total invoicing shall not exceed the Contract Value without a written amendment
+    executed by authorized representatives of both parties.
+
+3. TERM AND RENEWAL
+3.1 This Agreement commences February 1, 2026 and continues for a fixed term of thirty-six (36) months,
+    expiring January 31, 2029 ("Initial Term").
+3.2 This Agreement shall NOT automatically renew. Any continuation of services beyond the Initial Term
+    requires a new written agreement executed by duly authorized representatives of both parties.
+3.3 Either party may open renewal negotiations no earlier than six (6) months prior to Initial Term expiry.
+
+4. TERMINATION
+4.1 Termination for Convenience: Either party may terminate this Agreement for any reason or no reason
+    by providing ninety (90) days' prior written notice to the other party.
+4.2 Termination for Cause: Either party may terminate immediately upon written notice if the other party:
+    (a) commits a material breach that remains uncured for thirty (30) business days after written notice
+        specifying the breach in reasonable detail;
+    (b) becomes insolvent, makes a general assignment for the benefit of creditors, or files for
+        protection under Title 11 of the United States Code (Bankruptcy Code).
+4.3 Upon termination, the Buyer shall pay for all services rendered through the effective termination
+    date. No further amounts shall be due or owing under this Agreement.
+
+5. PRICING AND PRICE REVIEW
+5.1 Monthly recurring charges are set forth in Schedule 2 (Pricing Schedule).
+5.2 Supplier may review pricing annually on each anniversary of the Commencement Date. Any price
+    increase shall not exceed the lesser of:
+    (a) five percent (5%) of the then-current monthly recurring charge; or
+    (b) the percentage change in the Consumer Price Index for All Urban Consumers (CPI-U) as published
+        by the U.S. Bureau of Labor Statistics for the twelve months preceding the review date.
+5.3 Supplier shall provide Buyer with a minimum of sixty (60) days' written notice prior to any price
+    increase. Buyer may reject the increase by providing thirty (30) days' written termination notice
+    within that sixty-day window.
+
+6. SERVICE LEVELS
+6.1 Supplier warrants that core network services shall be available for no less than 99.9% of each
+    calendar month ("SLA").
+6.2 Availability measurement excludes planned maintenance windows communicated at least five (5)
+    business days in advance.
+6.3 Service credits for SLA breaches:
+    - 99.0–99.89% availability: 5% credit on affected month's MRC
+    - 98.0–98.99% availability: 10% credit on affected month's MRC
+    - Below 98.0% availability:  20% credit on affected month's MRC
+6.4 Service credits are the Buyer's sole and exclusive remedy for SLA failures but do not limit
+    Buyer's right to terminate for repeated or material service failures under Section 4.2.
+
+7. LIMITATION OF LIABILITY
+7.1 Each party's total aggregate liability to the other under or in connection with this Agreement
+    (whether in contract, tort, strict liability, or otherwise) shall not exceed one hundred percent
+    (100%) of the total charges paid or payable by Buyer in the twelve (12) months immediately
+    preceding the event giving rise to the claim.
+7.2 In no event shall either party be liable for indirect, incidental, consequential, special, or
+    punitive damages, including lost profits, loss of revenue, loss of data, or loss of business
+    opportunity, whether or not such losses were foreseeable or a party was advised of their possibility.
+7.3 Nothing in this Agreement limits or excludes liability for: (a) gross negligence or willful
+    misconduct; (b) fraud or fraudulent misrepresentation; (c) death or bodily injury caused by a
+    party's negligence; or (d) any liability that cannot be excluded under applicable law.
+
+8. DATA PROTECTION AND PRIVACY
+8.1 The parties shall comply with all applicable federal and state data protection and privacy laws,
+    including without limitation the California Consumer Privacy Act (CCPA) as amended by the
+    California Privacy Rights Act (CPRA), and any other applicable state privacy statutes.
+8.2 Supplier shall process Buyer's personal data solely pursuant to Buyer's documented instructions
+    and solely for purposes of performing the services under this Agreement.
+8.3 Supplier shall implement and maintain commercially reasonable technical, physical, and
+    organizational security measures appropriate to the risk to protect Buyer's data.
+8.4 Supplier shall not transfer, sell, license, rent, or otherwise disclose Buyer's data, call records,
+    or network traffic data to any third party without Buyer's express prior written consent, except
+    as strictly required by applicable law or valid legal process, in which case Supplier shall notify
+    Buyer in advance to the extent permitted by law.
+
+9. INTELLECTUAL PROPERTY
+9.1 Each party retains exclusive ownership of its pre-existing intellectual property.
+9.2 Any work product, deliverables, or custom configurations developed specifically and exclusively
+    for Buyer under this Agreement shall vest in and be owned by Buyer upon receipt of full payment.
+
+10. CONFIDENTIALITY
+10.1 Each party shall hold the other party's Confidential Information in strict confidence and shall
+     not disclose it to any third party without prior written consent.
+10.2 Confidentiality obligations shall survive expiration or termination of this Agreement for five (5) years.
+
+11. DISPUTE RESOLUTION
+11.1 The parties shall attempt to resolve any dispute through good-faith negotiation within twenty (20)
+     business days of one party serving a written dispute notice on the other.
+11.2 If unresolved through negotiation, the parties shall submit the dispute to non-binding mediation
+     before either party may commence litigation or arbitration.
+11.3 This Agreement shall be governed by and construed in accordance with the laws of the State of
+     Delaware, without regard to its conflicts of law principles. The parties irrevocably consent to
+     the exclusive jurisdiction of the state and federal courts located in Wilmington, Delaware.
+
+12. GENERAL PROVISIONS
+12.1 This Agreement constitutes the entire agreement between the parties with respect to its subject
+     matter and supersedes all prior negotiations, representations, warranties, and understandings.
+12.2 No amendment or modification shall be effective unless made in writing and signed by authorized
+     representatives of both parties.
+12.3 If any provision is found invalid or unenforceable, the remaining provisions shall continue in
+     full force and effect.
+12.4 Neither party may assign this Agreement without the other party's prior written consent, except
+     in connection with a merger, acquisition, or sale of all or substantially all of a party's assets.
+
+EXECUTED by duly authorized representatives:
+
+For ClearPath Communications Inc.:       For Acme Corporation Inc.:
+Signature: ___________________           Signature: ___________________
+Name:      Michael Reynolds               Name:      Jennifer Park
+Title:     Chief Revenue Officer          Title:     Vice President, Procurement
+Date:      January 15, 2026               Date:      January 15, 2026
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SCHEDULE 1 — SERVICE DESCRIPTION (Summary)
+Managed SD-WAN connectivity across 12 U.S. locations; VoIP telephony for 450 users; 24/7 NOC
+monitoring; 4-hour on-site response SLA for hardware failures; quarterly business reviews.
+
+SCHEDULE 2 — PRICING SCHEDULE (Summary)
+Monthly Recurring Charge (MRC): USD 88,194
+One-time implementation fee:    USD 22,000 (due on contract execution)
+Total 36-month contract value:  USD 3,250,000 (inclusive of implementation fee)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

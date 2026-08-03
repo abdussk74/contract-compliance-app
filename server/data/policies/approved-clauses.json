@@ -1,0 +1,32 @@
+{
+  "policyId": "POL-CLAUSES-001",
+  "title": "Pre-Approved Standard Contract Clauses",
+  "version": "3.0",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Legal & Compliance",
+  "category": "approved-clauses",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Approved Liability Cap Language",
+      "content": "APPROVED: 'Each party's total aggregate liability under this Agreement shall not exceed one hundred percent (100%) of the total fees paid or payable by Buyer in the twelve (12) months immediately preceding the event giving rise to the claim.' This language is pre-approved and does not require Legal review. APPROVED VARIANT: 'Supplier's total liability shall not exceed the greater of USD 5,000,000 or one hundred percent (100%) of total fees paid in the preceding twelve months.' Any other liability cap language requires Legal review before execution."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Approved Termination for Convenience Language",
+      "content": "APPROVED: 'Either party may terminate this Agreement for convenience upon ninety (90) days' prior written notice to the other party, without liability to the terminating party other than for fees accrued and unpaid as of the termination effective date.' APPROVED VARIANT: 'Buyer may terminate this Agreement for any reason upon sixty (60) days' written notice. Upon such termination, Buyer shall pay for services rendered through the termination date.' Termination notice periods exceeding 90 days require VP Procurement review. Any clause removing Buyer's termination right requires General Counsel approval."
+    },
+    {
+      "sectionId": "3",
+      "heading": "Approved Data Protection Language",
+      "content": "APPROVED: 'Supplier shall process Buyer's data solely for the purpose of providing the services under this Agreement and shall not sell, license, transfer, or otherwise disclose Buyer's data to any third party without Buyer's prior written consent, except as required by law.' APPROVED with DPA: This clause must be accompanied by an executed Data Processing Agreement meeting Acme's DPA template requirements when personal data is involved. NOT APPROVED: Any language permitting the vendor to use Buyer data for vendor's own analytics, marketing, product improvement, or transfer to affiliates without specific consent."
+    },
+    {
+      "sectionId": "4",
+      "heading": "Approved Price Escalation Language",
+      "content": "APPROVED: 'Supplier may adjust pricing on each anniversary of the Commencement Date by the lesser of (a) five percent (5%) or (b) the percentage change in the Consumer Price Index for All Urban Consumers (CPI-U) for the preceding 12 months, provided Supplier gives Buyer not less than sixty (60) days' advance written notice.' APPROVED VARIANT: 'Pricing is fixed for the Initial Term. Any renewal term pricing is subject to mutual agreement.' NOT APPROVED: Language allowing unlimited, uncapped, or discretionary price increases, or annual increases exceeding ten percent (10%)."
+    }
+  ]
+}

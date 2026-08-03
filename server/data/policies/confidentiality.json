@@ -1,0 +1,27 @@
+{
+  "policyId": "POL-CONF-001",
+  "title": "Confidentiality and Non-Disclosure Obligations Policy",
+  "version": "1.1",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Legal & Compliance",
+  "category": "confidentiality",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Minimum Confidentiality Period",
+      "content": "All vendor contracts must include confidentiality obligations that survive termination or expiry of the agreement. The minimum acceptable post-termination confidentiality period is three (3) years. Contracts with confidentiality periods shorter than three years require VP of Legal approval. Contracts with no confidentiality obligation, or with confidentiality obligations that expire with the agreement, are categorically unacceptable and will be rejected."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Scope of Confidential Information",
+      "content": "The definition of Confidential Information in vendor contracts must include: business plans and strategies, financial data, customer data, pricing information, technical systems and source code, personnel data, and unpublished product information. Narrow definitions that exclude categories routinely shared with vendors (e.g., excluding 'operational data' or 'usage data') are unacceptable and must be renegotiated. Confidentiality must be mutual or at minimum must bind the vendor to Acme's standards."
+    },
+    {
+      "sectionId": "3",
+      "heading": "Return or Destruction of Confidential Information",
+      "content": "Upon termination or expiry, vendors must be contractually obligated to either return or certifiably destroy all Acme Confidential Information within thirty (30) days of written request. Vendor retention of Acme data beyond the required destruction period without a documented legal basis (e.g., regulatory hold) is a HIGH risk. Certifications of destruction must be provided in writing."
+    }
+  ]
+}

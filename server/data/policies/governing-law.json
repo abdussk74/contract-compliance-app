@@ -1,0 +1,27 @@
+{
+  "policyId": "POL-GOVLAW-001",
+  "title": "Governing Law and Jurisdiction Policy",
+  "version": "1.2",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Legal & Compliance",
+  "category": "governing-law",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Preferred Governing Law Jurisdictions",
+      "content": "Acme Corporation prefers agreements governed by the laws of the State of California or the State of New York. California law is the default for all technology and services contracts. New York law is acceptable for financial and professional services engagements. Delaware law is acceptable for corporate or equity-related agreements. Contracts governed by the laws of Texas, Washington, or Illinois require VP Legal approval before execution."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Prohibited Governing Law",
+      "content": "Contracts governed by foreign law (outside the United States), international law, or offshore jurisdiction law are not acceptable without explicit General Counsel approval. Contracts purporting to apply only international arbitration rules without a US state law basis require escalation. Vendor attempts to apply their home country's law to cross-border service agreements with Acme will be treated as a HIGH risk flag."
+    },
+    {
+      "sectionId": "3",
+      "heading": "Venue and Dispute Forum",
+      "content": "Acme's preferred dispute venue is the state or federal courts located in San Francisco County, California, or the Southern District of New York. Exclusive jurisdiction clauses requiring Acme to litigate outside the United States are categorically unacceptable and constitute grounds for rejection. Non-exclusive jurisdiction provisions are acceptable if they designate a US court."
+    }
+  ]
+}

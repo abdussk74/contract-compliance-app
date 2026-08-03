@@ -1,0 +1,27 @@
+{
+  "policyId": "POL-PAYMENT-001",
+  "title": "Acceptable Payment Terms Policy",
+  "version": "1.2",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Finance",
+  "category": "payment",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Standard Payment Terms",
+      "content": "Acme Corporation's standard payment terms for vendor invoices are Net 30 calendar days from the invoice date. Net 15 terms are acceptable for invoice values below USD 10,000. Net 45 terms are acceptable for contracts with total annual value below USD 1,000,000 but require Finance Director approval for higher-value contracts. Net 60 or longer terms are not standard and require CFO approval regardless of contract value. Invoices in advance (pre-payment) are not acceptable for amounts exceeding USD 50,000 without a performance bond or equivalent security."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Late Payment Interest and Penalties",
+      "content": "Acme accepts late payment interest charges at commercially standard rates. The maximum acceptable late payment interest rate is 1.5% per month (18% per annum simple interest). Compound interest on overdue balances is not acceptable except where required by applicable law. Interest rates exceeding 18% per annum constitute potentially usurious terms under many US state laws and are subject to mandatory legal review. Administrative fees for returned payments are acceptable up to USD 50 per occurrence. Fees above this amount require Legal review."
+    },
+    {
+      "sectionId": "3",
+      "heading": "Minimum Spend Commitments",
+      "content": "Minimum spend or minimum traffic commitments that require Acme to pay for services whether or not used are considered financial risk. Minimum commitments exceeding 25% of budgeted usage require VP Finance approval. Minimum commitments exceeding 60% of budgeted usage require CFO approval. Minimum spend provisions combined with irrevocable terms create disproportionate financial exposure and require immediate escalation to the CFO and General Counsel."
+    }
+  ]
+}

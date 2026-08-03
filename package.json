@@ -1,0 +1,45 @@
+{
+  "name": "contract-compliance-app",
+  "version": "2.0.0",
+  "description": "Agentic AI contract compliance platform — Acme Corporation",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/scripts/seedPolicies.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:agents": "jest tests/agents",
+    "test:tools": "jest tests/tools",
+    "test:policies": "jest tests/policies",
+    "test:security": "jest tests/security",
+    "test:orchestration": "jest tests/orchestration",
+    "test:e2e": "jest tests/e2e",
+    "eval": "node evaluation/runner.js",
+    "eval:report": "node evaluation/report.js",
+    "package:safe": "node scripts/packageSafe.js"
+  },
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "chromadb": "^1.9.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "nodemailer": "^8.0.7",
+    "openai": "^4.52.7",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/**/*.test.js"
+    ],
+    "testTimeout": 10000,
+    "forceExit": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "policyId": "POL-INFOSEC-001",
+  "title": "Vendor Information Security Requirements Policy",
+  "version": "1.6",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Chief Information Security Officer",
+  "category": "information-security",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Mandatory Security Assessment Requirements",
+      "content": "All vendors processing Acme data, accessing Acme systems, or providing critical infrastructure services must maintain a current and valid security assessment. Acceptable certifications include: SOC 2 Type II (preferred), ISO/IEC 27001, FedRAMP Moderate or High authorization, or Acme's proprietary Third-Party Security Assessment (TPSA). Security assessments must have been completed within the preceding 12 months to be considered current. Vendors with expired security assessments are classified as high-risk and cannot be approved for new contracts or renewals without completing an updated assessment. Expired assessments that are more than 6 months overdue constitute grounds for contract suspension."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Contractual Security Obligations",
+      "content": "Vendor contracts must include the following security obligations: (a) maintenance of commercially reasonable technical, physical, and organizational security measures appropriate to the risk; (b) security incident notification to Acme within 72 hours of discovery of any breach involving Acme data; (c) cooperation with Acme security audits and assessments upon reasonable notice (minimum annual right); (d) prohibition on unauthorized sub-processing of Acme data; (e) secure disposal of Acme data upon contract termination within 30 days; (f) annual penetration testing for vendors with direct access to Acme's production systems. Contracts missing these provisions require CISO review before execution."
+    },
+    {
+      "sectionId": "3",
+      "heading": "Vendor Risk Classification",
+      "content": "Vendors are classified into four risk tiers: CRITICAL (access to Acme production systems or sensitive financial data), HIGH (access to Acme employee personal data or significant operational dependency), MEDIUM (limited data access, standard commercial services), LOW (no data access, commodity services). CRITICAL and HIGH tier vendors require annual security re-assessment. MEDIUM tier vendors require bi-annual re-assessment. LOW tier vendors require assessment only upon contract initiation. Tier classification is determined by the CISO in consultation with Procurement. All three demo vendors (ClearPath, NationalNet, PrimeLink) are classified as HIGH tier due to network infrastructure access."
+    }
+  ]
+}

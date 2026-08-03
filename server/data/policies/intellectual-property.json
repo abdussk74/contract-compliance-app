@@ -1,0 +1,27 @@
+{
+  "policyId": "POL-IP-001",
+  "title": "Intellectual Property Ownership and Licensing Policy",
+  "version": "1.0",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Legal & Compliance",
+  "category": "intellectual-property",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Work-for-Hire and Custom Development",
+      "content": "Any software, documentation, reports, deliverables, or other work product created by a vendor specifically for Acme Corporation under a services agreement must be considered a work-for-hire and Acme must own all intellectual property rights. Contracts that vest IP ownership in the vendor for custom-developed Acme deliverables are unacceptable and will be rejected. Vendors may retain ownership of pre-existing IP and general methodologies but must grant Acme a perpetual, royalty-free license to use them within the deliverables."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Open Source and Third-Party Licenses",
+      "content": "Vendors must disclose all open-source components included in deliverables. Components licensed under copyleft licenses (GPL, LGPL, AGPL) that could impose licensing obligations on Acme's proprietary code require CISO and Legal approval before the contract may proceed. Permissive open-source licenses (MIT, Apache 2.0, BSD) are acceptable without escalation. Vendors who embed third-party proprietary software must ensure Acme receives appropriate sublicensing rights at no additional cost."
+    },
+    {
+      "sectionId": "3",
+      "heading": "Data as Intellectual Property",
+      "content": "Acme Corporation's proprietary data, including usage data, transaction records, business intelligence, and any derivative analytics produced from Acme data, belongs exclusively to Acme. Vendors may not claim any intellectual property right over Acme's data or data derivatives. Any contractual provision allowing vendors to use Acme data to train AI/ML models, develop competing products, or create anonymised benchmark datasets for third-party use is a CRITICAL violation requiring contract rejection."
+    }
+  ]
+}

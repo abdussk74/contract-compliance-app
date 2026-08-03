@@ -1,0 +1,27 @@
+{
+  "policyId": "POL-AUTORENEWAL-001",
+  "title": "Auto-Renewal and Contract Continuation Policy",
+  "version": "1.3",
+  "effectiveDate": "2025-01-01",
+  "reviewDate": "2026-01-01",
+  "owner": "Procurement",
+  "category": "auto-renewal",
+  "status": "ACTIVE",
+  "sections": [
+    {
+      "sectionId": "1",
+      "heading": "Maximum Acceptable Auto-Renewal Notice Period",
+      "content": "Acme Corporation's maximum acceptable notice period to prevent auto-renewal is 90 days prior to the end of the then-current term. Notice periods between 91 and 150 days require VP Procurement approval and must be logged in the contract management system with calendar reminders set at 180 days before term expiry. Notice periods exceeding 150 days are subject to automatic contract rejection as they create unacceptable operational risk of inadvertent renewal due to insufficient lead time for procurement review and vendor transition planning."
+    },
+    {
+      "sectionId": "2",
+      "heading": "Preferred Auto-Renewal Provisions",
+      "content": "Acme's preferred contract structure does not include automatic renewal. Contracts should require affirmative written agreement from both parties to continue beyond the initial term. Where auto-renewal is commercially unavoidable, Acme's preferred position is a 30-60 day notice window. Auto-renewal terms should allow electronic notice (email) in addition to certified mail. Contracts requiring certified mail only for non-renewal notices impose an unreasonable procedural burden and should be renegotiated."
+    },
+    {
+      "sectionId": "3",
+      "heading": "Renewal Term Length",
+      "content": "When auto-renewal is present, the renewal term should not exceed 12 months per renewal cycle unless both parties affirmatively agree otherwise. Automatic renewal into multi-year terms (e.g., automatic 24 or 36-month renewals) require CFO and General Counsel approval. The risk of locking into a long renewal term without affirmative decision-making is disproportionate to commercial benefit."
+    }
+  ]
+}
